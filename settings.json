@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "your.server.ip",
-    "port": 25565,
+    "ip": "cladhurdle-cP5R.aternos.me",
+    "port": 45356,
     "version": "",
     "try-creative": false
   },
